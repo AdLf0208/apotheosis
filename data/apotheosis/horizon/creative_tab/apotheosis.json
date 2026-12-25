@@ -1,0 +1,9 @@
+{
+  "title": "itemGroup.apotheosis",
+  "icon": "apotheosis:iron_upgrade_smithing_template",
+  "items": [
+    "apotheosis:iron_upgrade_smithing_template",
+    "apotheosis:gold_upgrade_smithing_template",
+    "apotheosis:diamond_upgrade_smithing_template"
+  ]
+}

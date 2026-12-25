@@ -3,3 +3,9 @@ target/
 *.hmod
 .e2e/
 e2e-shots/
+.e2e-env
+.minecraft/
+.launcher-bin/
+.launcher-pinbuilt/
+.sdk-cache/
+.hmod-tool/
